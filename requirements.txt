@@ -1,0 +1,8 @@
+# requeriments.txt para app.py
+# Agrega aquí los paquetes que usas en tu app.py
+
+streamlit
+pandas
+openpyxl
+
+# Si usas otros paquetes, agrégalos aquí.
